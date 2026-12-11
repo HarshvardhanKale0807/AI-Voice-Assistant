@@ -1,0 +1,31 @@
+
+{
+    "custom_commands": [
+        {
+            "phrases": [
+                "open college",
+                "open my college"
+            ],
+            "action": "open_url",
+            "value": "https://www.google.com",
+            "response": "Opening your college website."
+        },
+        {
+            "phrases": [
+                "open my portfolio",
+                "show my portfolio"
+            ],
+            "action": "open_url",
+            "value": "https://github.com",
+            "response": "Opening your portfolio."
+        },
+        {
+            "phrases": [
+                "who is my assistant"
+            ],
+            "action": "say",
+            "value": "I am your personal AI voice assistant.",
+            "response": "Here is your answer."
+        }
+    ]
+}
